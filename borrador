@@ -1,0 +1,126 @@
+/*
+
+<section class="margenes">
+        <div class="contenedor-margenes">
+            <div class="contenedor-texto">
+                <h1 class="seccion">producto que quiero</h1>
+                <p class="seccion">descripcion del producto que quiero</p>
+            </div>
+            <div class="contenedor-img">
+            <img src="./imagenes/xboxAdaptable.jpg" alt="producto" class="contenedor-img">
+            </div>
+        </div>
+    </section>
+    
+
+    
+    <section class="margenes">
+         <div class="contenedor-margenes-izq" >
+            <div class="contenedor-texto">
+        <h2 class="seccion">Caracteristicas</h2>
+        <p class="seccion">caraaacteristicas del producto</p>
+        </div>
+        <div class="contenedor-img">
+            <img src="./imagenes/xboxAdaptable.jpg" alt="producto" class="contenedor-img">
+        </div>
+        </div>
+    </section>
+
+
+    /* estilos caracteristicas ejercicioLibro */
+
+
+.imagen-cabecera {
+    width: 100%;
+    height: 100%;
+}
+
+.imagen-ajustada {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+
+.seccion-destacados {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(250px, 1fr));
+    gap: 40px;
+    justify-items: center;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    width: 260px;
+    text-align: center;
+    transition: transform 0.2s;
+
+}
+
+.tarjeta:hover {
+    transform: scale(1.50);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tarjeta h3 {
+    font-size: 1.1em;
+    margin: 10px 0 5px;
+}
+
+.tarjeta p {
+    margin: 4px 0;
+}
+
+.tarjeta button {
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.tarjeta button:hover {
+    background-color: #555;
+}
+
+
+.imagen-body-carac{
+
+   
+    position: relative;
+    align-items: center;
+    align-content: baseline;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: top center;
+    background-color: #f4f4f4;
+    background-position-y: 200px;
+    
+}
+.cartersticas-letra{
+    color: grey;
+    text-align: left;
+    margin-top: 70px;
+    
+}
+*/
